@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1f30e6bd-ca52-45fe-8c30-335abf10a6ee" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Dart File" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3NstAFd8cmOEzgYqDywyOHDe5bR" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Dart Command Line App....dart.executor": "Run",
+    "Dart Command Line App.Q1 Minimum Value.dart.executor": "Run",
+    "Dart Command Line App.Q1.dart.executor": "Run",
+    "Dart Command Line App.Q10 Selection Sort.dart.executor": "Run",
+    "Dart Command Line App.Q2 Second Smallest.dart.executor": "Run",
+    "Dart Command Line App.Q2.dart.executor": "Run",
+    "Dart Command Line App.Q3 Contains Value.dart.executor": "Run",
+    "Dart Command Line App.Q3.dart.executor": "Run",
+    "Dart Command Line App.Q4 Even Numbers Sum.dart.executor": "Run",
+    "Dart Command Line App.Q4.dart.executor": "Run",
+    "Dart Command Line App.Q5 Assign Grades.dart.executor": "Run",
+    "Dart Command Line App.Q6 Analyze Scores.dart.executor": "Run",
+    "Dart Command Line App.Q7 Reverse Array.dart.executor": "Run",
+    "Dart Command Line App.Q8 Distinct Numbers.dart.executor": "Run",
+    "Dart Command Line App.Q9 Count Occurrences.dart.executor": "Run",
+    "Dart Command Line App.practice.dart.executor": "Run",
+    "Dart Command Line App.q9.dart.executor": "Run",
+    "Dart Command Line App.test 2.dart.executor": "Run",
+    "Dart Command Line App.test 3.dart.executor": "Run",
+    "Dart Command Line App.test.dart.executor": "Run",
+    "Dart Command Line App.testt.dart.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "dart.analysis.tool.window.visible": "false",
+    "kotlin-language-version-configured": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Dart Command Line App.Q10 Selection Sort.dart">
+    <configuration name="Q10 Selection Sort.dart" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application" temporary="true" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/lib/Q10 Selection Sort.dart" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Q6 Analyze Scores.dart" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application" temporary="true" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/lib/Q6 Analyze Scores.dart" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Q7 Reverse Array.dart" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application" temporary="true" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/lib/Q7 Reverse Array.dart" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Q8 Distinct Numbers.dart" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application" temporary="true" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/lib/Q8 Distinct Numbers.dart" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Q9 Count Occurrences.dart" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application" temporary="true" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/lib/Q9 Count Occurrences.dart" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration name="ass3_answer.dart" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application">
+      <option name="filePath" value="$PROJECT_DIR$/bin/ass3_answer.dart" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Tests in ass3_answer" type="DartTestRunConfigurationType" factoryName="Dart Test">
+      <option name="filePath" value="$PROJECT_DIR$" />
+      <option name="scope" value="FOLDER" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Dart Command Line App.Q10 Selection Sort.dart" />
+        <item itemvalue="Dart Command Line App.Q9 Count Occurrences.dart" />
+        <item itemvalue="Dart Command Line App.Q8 Distinct Numbers.dart" />
+        <item itemvalue="Dart Command Line App.Q7 Reverse Array.dart" />
+        <item itemvalue="Dart Command Line App.Q6 Analyze Scores.dart" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-cffe25b9f5b3-intellij.indexing.shared.core-IU-253.28294.334" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1f30e6bd-ca52-45fe-8c30-335abf10a6ee" name="Changes" comment="" />
+      <created>1798047460709</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798047460709</updated>
+    </task>
+    <servers />
+  </component>
+</project>
